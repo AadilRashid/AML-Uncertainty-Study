@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/
+*.npy
+*.zip
+.env
+.DS_Store
+figures/
